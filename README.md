@@ -73,7 +73,7 @@ Advanced-Stock-Portfolio-Optimizer/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/jagadishreddy31/CCC_project.git
 cd your-repo
 ```
 
@@ -207,6 +207,6 @@ This project is open-source and available under the MIT License.
 ## 👨‍💻 Author
 
 Your Name
-GitHub: https://github.com/your-username
+GitHub: https://github.com/jagadishreddy31
 
 ---
